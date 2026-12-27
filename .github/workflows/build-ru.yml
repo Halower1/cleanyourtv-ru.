@@ -23,7 +23,7 @@ jobs:
           java-version: "21"
       - name: Add Russian strings
         run: |
-          unzip -q mine/cleanyourtv-ru-full.zip -d ru
+          unzip -q mine/cleanyourtv-ru-full*.zip -d ru
           cp -r ru/cleanyourtv-app-0.4.8/. src/
       - name: Build
         working-directory: src
